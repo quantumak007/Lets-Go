@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ব্যক্তিগত পোর্টফোলিও | আপনার নাম</title>
+
+  <!-- Google font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- স্টাইলশীট -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ========================
+       NAVBAR
+       পরিবর্তন করতে চাইলে এই লিংকগুলো আপডেট করুন
+       ========================= -->
+  <header class="site-header">
+    <nav class="nav container">
+      <div class="brand">আপনার নাম</div>
+      <ul class="nav-links">
+        <li><a href="#home">হোম</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#table">Table</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#achievements">Achievement</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <!-- মোবাইল মেনু টগল -->
+      <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+    </nav>
+  </header>
+
+  <!-- ========================
+       HERO / SECTION ১ - Name, About, Picture
+       ========================= -->
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+      <!-- ছবি: নিজের ছবি যোগ করুন src-এ -->
+      <div class="hero-img">
+        <!-- এখানে ছবি আপলোড করে পথ দিন -->
+        <img src="https://via.placeholder.com/360x360.png?text=Your+Photo" alt="আপনার ছবি" />
+      </div>
+
+      <div class="hero-content">
+        <h1>সালাম, আমি <span class="accent">আপনার নাম</span></h1>
+        <p class="lead">
+          <!-- About yourself: এখানে নিজের পরিচিতি বাংলায় লিখুন -->
+          আমি একজন ওয়েব ডেভেলপার / ডিজাইনার। HTML, CSS, JavaScript এ পারদর্শী এবং সুন্দর, রেসপনসিভ ইউআই বানাতে ভালবাসি।
+        </p>
+
+        <div class="hero-meta">
+          <a class="btn" href="#projects">মাই ওয়ার্ক</a>
+          <a class="btn btn-outline" href="#contact">কানেক্ট করুন</a>
+        </div>
+
+        <!-- ছোট তথ্য (optional) -->
+        <ul class="meta-list">
+          <li><strong>লোকেশন:</strong> ঢাকা, বাংলাদেশ</li>
+          <li><strong>ইমেইল:</strong> youremail@example.com</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================
+       SECTION ২ - Table (আপনার ডাটা অনুযায়ী বদলান)
+       ========================= -->
+  <section id="table" class="section container">
+    <h2 class="section-title">টেবিল</h2>
+    <p class="section-sub">নিচে ব্যক্তিগত তথ্য/প্রকল্পের সারাংশ টেবিল আকারে দেওয়া হল</p>
+
+    <div class="table-wrap">
+      <table class="info-table" aria-label="Personal info table">
+        <thead>
+          <tr>
+            <th>আইটেম</th>
+            <th>বিবরণ</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>পূর্ণ নাম</td>
+            <td>আপনার নাম</td>
+          </tr>
+          <tr>
+            <td>পেশা</td>
+            <td>ওয়েব ডেভেলপার / ফ্রিল্যান্সার</td>
+          </tr>
+          <tr>
+            <td>অভিজ্ঞতা</td>
+            <td>২ বছর (উদাহরণ)</td>
+          </tr>
+          <tr>
+            <td>প্রধান টেকনিক্যাল স্কিল</td>
+            <td>HTML, CSS, JavaScript, React</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ========================
+       SECTION ৩ - Skills (প্রগ্রেস বার)
+       ========================= -->
+  <section id="skills" class="section container">
+    <h2 class="section-title">Skills</h2>
+    <p class="section-sub">আপনার দক্ষতাগুলো এখানে দেখান</p>
+
+    <div class="skills-grid">
+      <!-- প্রতিটি স্কিলের জন্য .skill ব্লক -->
+      <div class="skill">
+        <h3>HTML / CSS</h3>
+        <div class="progress" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100">
+          <span class="progress-fill" style="width:95%"></span>
+        </div>
+      </div>
+
+      <div class="skill">
+        <h3>JavaScript</h3>
+        <div class="progress" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
+          <span class="progress-fill" style="width:85%"></span>
+        </div>
+      </div>
+
+      <div class="skill">
+        <h3>React / Next.js</h3>
+        <div class="progress" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+          <span class="progress-fill" style="width:75%"></span>
+        </div>
+      </div>
+
+      <div class="skill">
+        <h3>UI/UX ডিজাইন</h3>
+        <div class="progress" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100">
+          <span class="progress-fill" style="width:70%"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================
+       SECTION ৪ - Educational Qualification
+       ========================= -->
+  <section id="education" class="section container">
+    <h2 class="section-title">Educational Qualification</h2>
+    <p class="section-sub">শিক্ষাগত যোগ্যতার তালিকা</p>
+
+    <div class="edu-list">
+      <article class="edu-item">
+        <h3>B.Sc. in CSE</h3>
+        <p class="edu-meta">বিশ্ববিদ্যালয় নাম — ২০১৮ - ২০২২</p>
+        <p>বর্ণনা (যদি প্রয়োজন)</p>
+      </article>
+
+      <article class="edu-item">
+        <h3>Higher Secondary (HSC)</h3>
+        <p class="edu-meta">কলেজ নাম — ২০১৬ - ২০১৮</p>
+      </article>
+
+      <!-- যদি আরো যোগ করতে চান, এখানে কপি-পেস্ট করুন -->
+    </div>
+  </section>
+
+  <!-- ========================
+       SECTION ৫ - Achievement
+       ========================= -->
+  <section id="achievements" class="section container">
+    <h2 class="section-title">Achievement</h2>
+    <p class="section-sub">আপনার অর্জনগুলো এখানে তালিকাভুক্ত করুন</p>
+
+    <ul class="achieve-list">
+      <li><strong>১.</strong> এক্সকাম্পিটিশনে ফার্স্ট প্রাইজ — ২০২১</li>
+      <li><strong>২.</strong> ফ্রিল্যান্সিং প্ল্যাটফর্মে ৫০+ প্রজেক্ট কমপ্লিট</li>
+      <li><strong>৩.</strong> ব্লগে ১০০+ পোস্ট এবং ৫০০০+ ভিউ</li>
+    </ul>
+  </section>
+
+  <!-- ========================
+       CONTACT / FOOTER
+       ========================= -->
+  <section id="contact" class="section container contact-section">
+    <h2 class="section-title">Contact</h2>
+    <p class="section-sub">যোগাযোগ করুন</p>
+
+    <form class="contact-form" action="#" method="post" onsubmit="alert('Form submitting is not configured in this demo.'); return false;">
+      <!-- form কনফিগার করতে চাইলে backend যোগ করুন -->
+      <input type="text" name="name" placeholder="আপনার নাম" required />
+      <input type="email" name="email" placeholder="আপনার ইমেইল" required />
+      <textarea name="message" rows="5" placeholder="আপনার বার্তা" required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p>© <span id="year"></span> আপনার নাম. সব অধিকার সংরক্ষিত।</p>
+      <div class="social">
+        <!-- লিংকগুলোর URL আপডেট করুন -->
+        <a href="#" aria-label="GitHub">GitHub</a>
+        <a href="#" aria-label="LinkedIn">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- স্ক্রিপ্ট -->
+  <script>
+    // Navbar toggle (mobile)
+    document.querySelector('.nav-toggle').addEventListener('click', function() {
+      document.querySelector('.nav-links').classList.toggle('open');
+    });
+
+    // Footer year auto-update
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
